@@ -13,6 +13,7 @@ const STATUS_STYLES: Record<string, { text: string; bg: string; border: string }
   Ongoing: { text: "#34d399", bg: "rgba(52,211,153,0.1)",  border: "rgba(52,211,153,0.3)"  },
   Partial: { text: "#fbbf24", bg: "rgba(251,191,36,0.1)",  border: "rgba(251,191,36,0.3)"  },
   Initial: { text: "#38bdf8", bg: "rgba(56,189,248,0.1)",  border: "rgba(56,189,248,0.3)"  },
+  Live: { text: "#10b981", bg: "rgba(16,185,129,0.1)",  border: "rgba(16,185,129,0.3)"  },
 };
 
 const projects = [
@@ -45,16 +46,21 @@ const projects = [
     image: "/intellidoc.png"
   },
   {
-    title: "EduChain",
-    year: "2025", status: "Initial",
+    title: "Sphynx",
+    year: "2026", status: "Live",
     bullets: [
-      "Blockchain-based decentralised web app to prevent fraud and duplication of academic certificates.",
-      "Uses Ethereum test-net for secure credential verification.",
-      "Prototype demonstrating blockchain's role in education trust.",
+      "Built a secure password manager with client-side encryption and zero-knowledge architecture.",
+      "Implemented Ethereum wallet authentication using Sign-In with Ethereum (EIP-4361) and JWT-based session management.",
+      "Developed a Chrome extension for secure autofill, credential capture, and vault access.",
+      "Utilized AES-256-GCM encryption and HKDF key derivation to ensure credentials remain protected and inaccessible to the server.",
     ],
-    tech: ["HTML", "CSS", "MongoDB", "Solidity", "Ethereum Test-net"],
-    color: "#7c3aed", link: "https://github.com/Saravana-creator/VIT_HACKATHON",
-    image: "/educhain.png"
+    tech: [
+      "Next.js", "React", "TypeScript", "Node.js", "Express.js", 
+      "PostgreSQL", "Prisma", "Neon", "Ethereum", "MetaMask", 
+      "Chrome Extension", "AES-256-GCM"
+    ],
+    color: "#7c3aed", link: "https://github.com/NAKULAN727/password-manager",
+    image: "/Sphynx.png"
   },
 ];
 
