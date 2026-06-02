@@ -60,6 +60,7 @@ const projects = [
       "Chrome Extension", "AES-256-GCM"
     ],
     color: "#7c3aed", link: "https://github.com/NAKULAN727/password-manager",
+    live: "https://password-manager-lt64zoshi-nakulans-projects.vercel.app/",
     image: "/Sphynx.png"
   },
 ];
@@ -190,15 +191,28 @@ export default function Projects() {
                   </div>
                 )}
 
-                <a
-                  href={p.link}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="btn-subtle inline-flex"
-                  style={{ borderColor: p.color, color: p.color }}
-                >
-                  GitHub ↗
-                </a>
+                <div className="flex gap-4">
+                  <a
+                    href={p.link}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn-subtle inline-flex"
+                    style={{ borderColor: p.color, color: p.color }}
+                  >
+                    GitHub ↗
+                  </a>
+                  {"live" in p && p.live && (
+                    <a
+                      href={p.live}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="btn-subtle inline-flex"
+                      style={{ borderColor: p.color, color: p.color }}
+                    >
+                      Link ↗
+                    </a>
+                  )}
+                </div>
               </motion.div>
             </div>
           );
