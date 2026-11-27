@@ -17,6 +17,7 @@ type InternshipItem = {
   summary: string;
   features: string[];
   skills: Record<string, SkillItem[]>;
+  github?: string;
   accentColor: string;
 };
 
@@ -54,6 +55,7 @@ const INTERNSHIPS: InternshipItem[] = [
         { name: "Excel", icon: "vscode-icons:file-type-excel" },
       ],
     },
+    github: "https://github.com/CodeNeticZ2006/CRM_Maram_Milk",
     accentColor: "#00f5d4",
   },
 ];
@@ -189,6 +191,20 @@ export default function Internships() {
                 </div>
               ))}
             </div>
+
+            {intern.github && (
+              <div className="flex gap-4 pt-2">
+                <a
+                  href={intern.github}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="btn-subtle inline-flex"
+                  style={{ borderColor: intern.accentColor, color: intern.accentColor }}
+                >
+                  GitHub ↗
+                </a>
+              </div>
+            )}
           </motion.div>
         ))}
       </div>
