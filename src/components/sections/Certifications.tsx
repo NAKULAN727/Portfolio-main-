@@ -44,6 +44,30 @@ const CERTIFICATIONS = [
     icon: "fluent:code-block-24-regular",
     link: "https://udemy-certificate.s3.amazonaws.com/pdf/UC-3ec836ba-dccf-4b64-9591-d8e8a6965c9c.pdf",
   },
+  {
+    id: 6,
+    title: "NPTEL Design Thinking (Elite)",
+    issuer: "NPTEL",
+    year: "2026",
+    icon: "ph:lightbulb-duotone",
+    link: "https://drive.google.com/drive/folders/1YWfFJEnFuBLkoL5eEJO2lGHIfzFLML_H",
+  },
+  {
+    id: 7,
+    title: "NPTEL Organization Behaviour",
+    issuer: "NPTEL",
+    year: "2026",
+    icon: "ph:users-three-duotone",
+    link: "https://drive.google.com/drive/folders/1YWfFJEnFuBLkoL5eEJO2lGHIfzFLML_H",
+  },
+  {
+    id: 8,
+    title: "AWS Cloud Practitioner (CLF-C02) Practice Exam",
+    issuer: "AWS",
+    year: "2025",
+    icon: "mdi:aws",
+    link: "https://drive.google.com/drive/folders/1Z07meqS53-f6Sv2YPdQl6cEptojcz2bM",
+  },
 ];
 
 function CertCard({ cert, index }: { cert: typeof CERTIFICATIONS[0], index: number }) {

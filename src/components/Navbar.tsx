@@ -1,9 +1,10 @@
 "use client";
 import { useState, useEffect } from "react";
 import { motion } from "framer-motion";
+import AnimatedNLogo from "@/components/AnimatedNLogo";
 
 
-const LINKS = ["About", "Studies", "Skills", "Projects", "Achievements", "Certifications", "Contact"];
+const LINKS = ["About", "Studies", "Internships", "Skills", "Projects", "Achievements", "Certifications", "Contact"];
 
 export default function Navbar() {
   const [mounted, setMounted] = useState(false);
@@ -38,20 +39,12 @@ export default function Navbar() {
       transition={{ duration: 0.55, ease: [0.16, 1, 0.3, 1] }}
     >
       {/* Logo */}
-      <a href="#hero" className="flex items-center transition-transform hover:scale-105 duration-300 shrink-0">
-        <img 
-          src="/logo.png" 
-          alt="SVN Logo" 
-          className="h-10 md:h-16 scale-125 md:scale-150 w-auto object-contain mix-blend-screen origin-left" 
-          style={{ 
-            maskImage: "radial-gradient(circle, black 30%, transparent 65%)",
-            WebkitMaskImage: "radial-gradient(circle, black 30%, transparent 65%)"
-          }}
-        />
+      <a href="#hero" aria-label="Home" className="h-10 md:h-16 flex items-center shrink-0">
+        <AnimatedNLogo size={34} />
       </a>
 
       {/* Desktop Links */}
-      <ul className="hidden lg:flex gap-8 items-center">
+      <ul className="hidden lg:flex gap-5 xl:gap-8 items-center">
         {LINKS.map((l) => (
           <li key={l} className="relative">
             <a

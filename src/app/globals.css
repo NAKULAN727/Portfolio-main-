@@ -198,6 +198,99 @@ body {
   }
 }
 
+/* ── Animated N Logo ──────────────────────────────────────────────────────── */
+.n-logo-svg {
+  filter:
+    drop-shadow(0 0 4px rgba(0, 245, 212, 0.45))
+    drop-shadow(0 0 9px rgba(37, 99, 235, 0.3));
+}
+
+.n-logo-seg-1 {
+  animation: n-draw-seg-1 3.2s linear infinite;
+}
+
+.n-logo-seg-2 {
+  animation: n-draw-seg-2 3.2s linear infinite;
+}
+
+.n-logo-seg-3 {
+  animation: n-draw-seg-3 3.2s linear infinite;
+}
+
+@keyframes n-draw-seg-1 {
+  0% {
+    stroke-dashoffset: 24;
+    opacity: 0;
+  }
+  0.01% {
+    stroke-dashoffset: 24;
+    opacity: 1;
+  }
+  11.54%,
+  79.81% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+  87.49% {
+    opacity: 1;
+  }
+  87.5%,
+  100% {
+    stroke-dashoffset: 24;
+    opacity: 0;
+  }
+}
+
+@keyframes n-draw-seg-2 {
+  0%,
+  11.53% {
+    stroke-dashoffset: 30;
+    opacity: 0;
+  }
+  11.54% {
+    stroke-dashoffset: 30;
+    opacity: 1;
+  }
+  25.96%,
+  70.19% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+  79.8% {
+    opacity: 1;
+  }
+  79.81%,
+  100% {
+    stroke-dashoffset: 30;
+    opacity: 0;
+  }
+}
+
+@keyframes n-draw-seg-3 {
+  0%,
+  25.95% {
+    stroke-dashoffset: 24;
+    opacity: 0;
+  }
+  25.96% {
+    stroke-dashoffset: 24;
+    opacity: 1;
+  }
+  37.5%,
+  62.5% {
+    stroke-dashoffset: 0;
+    opacity: 1;
+  }
+  70.18% {
+    opacity: 1;
+  }
+  70.19%,
+  100% {
+    stroke-dashoffset: 24;
+    opacity: 0;
+  }
+}
+
 /* ── Reduced motion ───────────────────────────────────────────────────────── */
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after {
@@ -205,5 +298,13 @@ body {
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
     scroll-behavior: auto !important;
+  }
+
+  .n-logo-seg-1,
+  .n-logo-seg-2,
+  .n-logo-seg-3 {
+    animation: none !important;
+    stroke-dashoffset: 0 !important;
+    opacity: 1 !important;
   }
 }
