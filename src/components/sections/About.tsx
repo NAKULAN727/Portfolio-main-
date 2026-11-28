@@ -7,7 +7,7 @@ import { motion, type Variants } from "framer-motion";
 // 1. Put your image in the `public` folder (e.g., public/my-photo.jpg).
 // 2. Change the url below to match your filename (e.g., "/my-photo.jpg").
 // =========================================================================
-const PROFILE_IMAGE_URL = "/second.jpeg";
+const PROFILE_IMAGE_URL = "/about-profile.png";
 
 const fadeUp: Variants = {
   hidden:  { opacity: 0, y: 40 },
@@ -155,7 +155,7 @@ export default function About() {
               <img 
                 src={PROFILE_IMAGE_URL}
                 alt="Nakulan's Profile" 
-                className="w-full h-full object-cover relative z-10 transition-transform duration-700 group-hover:scale-110"
+                className="w-full h-full object-cover object-top relative z-10 transition-transform duration-700 group-hover:scale-110"
                 style={{ borderRadius: "50%" }}
               />
             </div>

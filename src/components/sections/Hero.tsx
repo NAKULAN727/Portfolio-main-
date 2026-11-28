@@ -9,7 +9,7 @@ import gsap from "gsap";
 // 1. Put your image inside the `public` folder (e.g., public/my-photo.jpg).
 // 2. Change the url below to match your filename (e.g., "/my-photo.jpg").
 // =========================================================================
-const HERO_IMAGE_URL = "/first.jpeg";
+const HERO_IMAGE_URL = "/hero-profile.png";
 
 const ParticleBackground = dynamic(() => import("../three/ParticleBackground"), { ssr: false });
 
@@ -124,7 +124,7 @@ export default function Hero() {
               <img 
                 src={HERO_IMAGE_URL} 
                 alt="Nakulan" 
-                className="w-full h-full object-cover relative z-10" 
+                className="w-full h-full object-cover object-top relative z-10" 
               />
             </div>
           </motion.div>
